@@ -1,0 +1,7 @@
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, GitHub!");
+        System.out.println("My name is Ayush Dubey.");
+        System.out.println("My coding journey starts today!");
+    }
+}
